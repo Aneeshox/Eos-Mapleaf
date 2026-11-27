@@ -4,7 +4,7 @@ import csv
 def simple_extract(input_file, output_file):
     """Simple function to extract first two numbers from each line."""
     
-    with open(input_file, 'r') as f_in, open(output_file, 'w', newline='') as f_out:
+    with open(input_file, 'r', encoding="utf-8") as f_in, open(output_file, 'w', encoding="utf-8", newline='') as f_out:
         writer = csv.writer(f_out)
         
         for line in f_in:
